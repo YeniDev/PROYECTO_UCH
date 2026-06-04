@@ -1,0 +1,575 @@
+/* ==========================================================================
+   🎨 PALETA DE COLORES OFICIALES UCH
+   ========================================================================== */
+:root {
+    --azul-oscuro: #0a2540;
+    --azul-principal: #004b93;
+    --azul-brillante: #0062cc;
+    --celeste-interfaz: #00a4e4;
+    --rojo-uch: #e31a22;
+    --gris-fondo: #f4f7fa;
+    --texto-oscuro: #1c2d42;
+    --texto-suave: #60738a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: var(--texto-oscuro);
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ==========================================================================
+   1. BARRA SUPERIOR AZUL
+   ========================================================================== */
+.top-blue-bar {
+    background-color: #0076df;
+    padding: 10px 0;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.top-blue-bar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: opacity 0.2s;
+}
+
+.top-blue-bar a:hover {
+    opacity: 0.85;
+}
+
+.btn-top-postula {
+    background-color: var(--rojo-uch);
+    padding: 6px 18px;
+    border-radius: 3px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* ==========================================================================
+   2. NAVBAR PRINCIPAL (Fondo Azul e idéntico contraste con logo oficial)
+   ========================================================================== */
+.navbar-main {
+    background-color: #1e3a60; /* El azul oscuro exacto de la UCH */
+    padding: 12px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-main .container.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Contenedor del Logo */
+.brand-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand-logo img {
+    height: 52px; 
+    width: auto;   
+    display: block;
+}
+
+/* Menú de Navegación */
+.navigation-menu {
+    display: flex;
+    align-items: center;
+}
+
+.navigation-menu ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 16px;
+}
+
+.navigation-menu ul li {
+    display: inline-block;
+    white-space: nowrap; 
+}
+
+.navigation-menu ul li a {
+    color: #ffffff !important; 
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12px; 
+    letter-spacing: 0.3px;
+    transition: color 0.2s ease;
+}
+
+.navigation-menu ul li a:hover {
+    color: #00d2ff;
+}
+
+.navigation-menu ul li a i {
+    font-size: 9px;
+    margin-left: 4px;
+    color: rgba(255, 255, 255, 0.7);
+    vertical-align: middle;
+}
+
+/* ==========================================================================
+   3. HERO BANNER PRINCIPAL (Fondo Campus Equilibrado)
+   ========================================================================== */
+.hero-uch-real {
+    height: 80vh; 
+    background: linear-gradient(rgba(10, 37, 64, 0.45), rgba(10, 37, 64, 0.25)), url('images/UCH.png') no-repeat center 15%/cover;
+    display: flex;
+    align-items: center; 
+    color: white;
+    position: relative;
+    width: 100%;
+    
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+}
+
+.hero-content-box {
+    max-width: 600px;
+    margin-top: 0;
+    padding-left: 20px;
+}
+
+.badge-admision {
+    background-color: #0076df;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.hero-content-box h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.highlight-blue {
+    color: #00d2ff;
+}
+
+.hero-content-box p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    opacity: 0.95;
+}
+
+.hero-actions .btn-hero-white {
+    background-color: white;
+    color: var(--azul-oscuro);
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 4px;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.hero-actions .btn-hero-outline {
+    border: 2px solid white;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* ==========================================================================
+   4. BARRA DE ESTADÍSTICAS FLOTANTE
+   ========================================================================== */
+.stats-bar-section {
+    margin-top: -40px;
+    position: relative;
+    z-index: 10;
+}
+
+.stats-grid {
+    background-color: white;
+    border-radius: 8px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #eef2f6;
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-icon {
+    font-size: 28px;
+    color: var(--azul-principal);
+    margin-right: 15px;
+}
+
+.stat-txt h3 {
+    font-size: 18px;
+    color: var(--azul-oscuro);
+    font-weight: 800;
+}
+
+.stat-txt p {
+    font-size: 12px;
+    color: var(--texto-suave);
+    margin-top: 2px;
+}
+
+/* TÍTULOS COMUNES */
+.main-title-center {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.main-title-center h2 {
+    font-size: 26px;
+    color: var(--azul-oscuro);
+    font-weight: 800;
+}
+
+.title-line-short {
+    width: 45px;
+    height: 4px;
+    background-color: #0076df;
+    margin: 10px auto 0 auto;
+}
+
+/* ==========================================================================
+   5. SECCIÓN NUESTRAS CARRERAS (Ancho equilibrado libre de mockup de Bot)
+   ========================================================================== */
+.careers-and-bot-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.careers-layout-full {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.careers-cards-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.career-card-mini {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 35px 25px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.career-card-mini:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.career-icon-circle {
+    width: 55px;
+    height: 55px;
+    background-color: #f0f6fc;
+    color: #0076df;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+}
+
+.career-card-mini h4 {
+    font-size: 15px;
+    color: var(--azul-oscuro);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.career-card-mini p {
+    font-size: 13px;
+    color: var(--texto-suave);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.career-card-mini a {
+    color: #0076df;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.full-width-btn-box {
+    grid-column: span 2;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-view-all-careers {
+    background-color: #0056c6;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 4px;
+    display: inline-block;
+    transition: background-color 0.2s;
+}
+
+.btn-view-all-careers:hover {
+    background-color: #003b8e;
+}
+
+/* ==========================================================================
+   6. SECCIÓN NOTICIAS UCH
+   ========================================================================== */
+.news-section-uch {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.news-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.news-item-card {
+    background-color: white;
+    border: 1px solid #eef2f6;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.news-img-holder {
+    height: 180px;
+}
+
+.news-img-holder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-body-content {
+    padding: 20px;
+}
+
+.news-body-content h4 {
+    font-size: 14px;
+    color: var(--azul-oscuro);
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    height: 65px;
+    overflow: hidden;
+}
+
+.news-card-date {
+    font-size: 12px;
+    color: #0076df;
+    font-weight: 700;
+}
+
+.center-btn-container {
+    text-align: center;
+}
+
+.btn-more-news-outline {
+    border: 1px solid #0056c6;
+    color: #0056c6;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* ==========================================================================
+   7. SECCIÓN NUESTROS LOGROS (Color Oficial: #003B8E)
+   ========================================================================== */
+.achievements-section-blue {
+    background-color: #003B8E;
+    color: white;
+    padding: 70px 0;
+    text-align: center;
+}
+
+.achievements-main-header h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.achievements-main-header p {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 60px;
+}
+
+.trophies-layout-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.trophy-box-item {
+    border-right: 1px solid rgba(255,255,255,0.15);
+    padding: 0 10px;
+}
+
+.trophy-box-item:last-child {
+    border-right: none;
+}
+
+.trophy-icon-img {
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.trophy-box-item h3 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.trophy-box-item h5 {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+}
+
+.trophy-box-item p {
+    font-size: 12px;
+    opacity: 0.8;
+    margin: 5px 0;
+}
+
+.inner-brand-logo {
+    height: 25px;
+    margin-top: 10px;
+}
+
+.text-logo-white {
+    filter: brightness(0) invert(1);
+}
+
+/* ==========================================================================
+   8. MEGA FOOTER INSTITUCIONAL
+   ========================================================================== */
+.main-footer-uch {
+    background-color: #ffffff;
+    color: #4a5568;
+    padding: 60px 0 0 0;
+    border-top: 1px solid #e2e8f0;
+}
+
+.footer-columns-grid {
+    display: grid;
+    grid-template-columns: 220px repeat(4, 1fr) 250px;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.footer-logo {
+    height: 40px;
+    margin-bottom: 20px;
+}
+
+.social-medias-box a {
+    color: var(--azul-oscuro);
+    font-size: 16px;
+    margin-right: 12px;
+    text-decoration: none;
+}
+
+.footer-links-col h4 {
+    font-size: 12.5px;
+    color: var(--azul-principal);
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.footer-links-col a {
+    display: block;
+    color: #4a5568;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.footer-links-col p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.footer-links-col i {
+    color: #0076df;
+    margin-right: 6px;
+}
+
+/* Barra de Copyright Centrada */
+.footer-copyright-bar {
+    background-color: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    padding: 20px 0;
+}
+
+.footer-copyright-bar p {
+    font-size: 11px;
+    color: #718096;
+    font-weight: 700;
+    text-align: center; 
+    letter-spacing: 0.5px;
+    margin: 0;
+}
